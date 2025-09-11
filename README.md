@@ -20,6 +20,7 @@ Contenido del proyecto
 Tecnologías utilizadas
 
 🐍 Python
+
 🔹 pandas, numpy→ manipulación y cálculos estadísticos
 
 🔹 matplotlib, seaborn→ creación de visualizaciones
@@ -37,6 +38,7 @@ Metodología
 Corregir nombres de columnas y formatos.
 
 Gestionar registros incompletos o erróneos.
+
 4️⃣ Análisis descriptivo :
 
 Estadísticas básicas (media, mediana, moda, desviación estándar).
